@@ -8,4 +8,4 @@ Pyquiz is a program that helps you write Canvas quizzes.
 
 # Reference guides
 
-* [Pyquiz API documentation](https://ucbmath.github.io/pyquiz/)
+* [Pyquiz API documentation](https://ucbmath.github.io/pyquiz/pyquiz.html)
