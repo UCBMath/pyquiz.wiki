@@ -1,4 +1,4 @@
-Beyond giving a numerical grade, Canvas has a feature to give customized feedback to students after they submit their quiz.  The feedback can be given based on whether they got the question correct or not, and it can also be given per response (depending on the type of question).
+Beyond giving a numerical grade, Canvas has a feature to give customized automatic feedback to students after they submit their quiz.  The feedback can be given based on whether they got the question correct or not, and it can also be given per response (depending on the type of question).
 
 The following is a short-answer question where the student is supposed to type "after me" into a text box.
 ```python
