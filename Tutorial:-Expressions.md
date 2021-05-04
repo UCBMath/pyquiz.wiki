@@ -66,6 +66,36 @@ print(rf"\( \frac{{(a+1)^2}}{{ {expand((a + 1)**2)} }} = 1 \)")
 ```
 which gives the output `\( \frac{(a+1)^2}{ a^{2} + 2a + 1 } = 1 \)`.
 
+We can create a matrix using the `matrix` function:
+```python
+A = matrix([1, 2, 3],
+           [4, 5, 6],
+           [7, 8, a])
+print(A)
+```
+which has the output
+```
+\begin{bmatrix}1&2&3\\4&5&6\\7&8&a\end{bmatrix}
+```
+Notice that the (3,3) entry is the variable `a`.
+
+In Python, the matrix multiplication operator is `@` (versus `.` in Mathematica).  We can calculate the product of `A` with itself by
+```python
+print(A @ A)
+```
+giving
+```
+\begin{bmatrix}30&36&15 + 3a\\66&81&42 + 6a\\39 + 7a&54 + 8a&69 + a^{2}\end{bmatrix}
+```
+Of course, we can substitute the value of `a` in this calculation.
+```python
+print(replace(A @ A, [[a, 9]]))
+```
+gives
+```
+\begin{bmatrix}30&36&42\\66&81&96\\102&126&150\end{bmatrix}
+```
+
 ***
 
 A version of the file created in this tutorial is [here](https://github.com/UCBMath/pyquiz/blob/main/examples/simple_quiz.qz.py)
