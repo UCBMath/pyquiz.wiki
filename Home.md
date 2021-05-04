@@ -9,8 +9,12 @@ Pyquiz is a program that helps you write Canvas quizzes.
 
 # Howtos
 
-# Explanations
+* [[Howto: Giving automatic feedback]]
 
 # Reference guides
 
 * [Pyquiz API documentation](https://ucbmath.github.io/pyquiz/pyquiz.html)
+
+# Explanations
+
+* [[Explanation: 1-indexing vs 0-indexing]]
