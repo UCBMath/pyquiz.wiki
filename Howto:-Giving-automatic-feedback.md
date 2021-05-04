@@ -18,7 +18,7 @@ For questions with answers, after each answer you may decide to add an `answer_c
 
 `comment_general` is for comments that appear for the question no matter the student's answer.  This is augmented with `comment_correct` or `comment_incorrect` depending on whether the student answered the question correctly.
 
-It seems that canvas shows the `answer_comment` first and the `comment_general` last.
+It seems that canvas shows the `answer_comment` first, the `comment_correct` or `comment_incorrect` second, and the `comment_general` last.
 
 All of these comments support HTML.  If a comment goes on for multiple paragraphs, you can use `<p>` tags.  It also doesn't hurt to use raw multiline strings:
 ```python
