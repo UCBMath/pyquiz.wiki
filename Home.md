@@ -18,3 +18,4 @@ Pyquiz is a program that helps you write Canvas quizzes.
 # Explanations
 
 * [[Explanation: 1-indexing vs 0-indexing]]
+* [[Explanation: string interpolation]]
