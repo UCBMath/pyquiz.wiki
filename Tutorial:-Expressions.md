@@ -87,7 +87,7 @@ giving
 ```
 \begin{bmatrix}30&36&15 + 3a\\66&81&42 + 6a\\39 + 7a&54 + 8a&69 + a^{2}\end{bmatrix}
 ```
-Of course, we can substitute the value of `a` in this calculation.
+Of course, we can substitute the value of `a` in this calculation, for example by the value of 9.
 ```python
 print(replace(A @ A, [[a, 9]]))
 ```
