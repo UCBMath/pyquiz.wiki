@@ -4,7 +4,7 @@ This tutorial assumes you have completed [[Tutorial: Creating a simple quiz]].
 
 One of the features of Pyquiz is a simple computer algebra system.  It makes it easier to generate question variations with partially simplified algebraic expressions.
 
-You do not need to create a quiz to experiment with expressions, and this tutorial will give a few tips for how to do this.
+You do not need to create a full quiz to experiment with expressions, and this tutorial will give a few tips for how to do this.
 
 First, create a new file called `expr_test.qz.py` and add the following line to import the expression library:
 ```python
