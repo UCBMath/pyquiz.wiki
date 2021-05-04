@@ -24,3 +24,12 @@ x = 2*a+1
 print(rf"The value of \(\frac{{a}}{{x}}\) is \({frac(a, x)}\).")
 ```
 This prints "`The value of \(\frac{a}{x}\) is \(\frac{a}{2a + 1}\).`"  The example illustrates a shortcoming of f-strings and LaTeX, which is that curly braces have special significance.  To remedy this, doubling the curly braces turns off string interpolation for the expression.  This is why we wrote `\frac{{a}}{{x}}`.
+
+A useful pattern when writing quizzes is multiline strings.  Multiline strings are delimited with triple quotes --- either `"""` or `'''` (whichever you choose, you just need to make sure they match).  The previous example could be written as
+```python
+print(rf"""
+The value of \(\frac{{a}}{{x}}\) is \({frac(a, x)}\).
+""")
+```
+
+It's safe to use `rf""" ... """` for all of your string interpolation needs, even if you don't use the multiline feature.
