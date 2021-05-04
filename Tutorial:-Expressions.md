@@ -47,7 +47,7 @@ a^{2} + 2a + 1
 ```
 
 The value of a variable can be substituted for other expressions.  The most basic substitution function is `replace`, which replaces entire expressions for other expressions.
-```
+```python
 print(replace((a + 1)**2, [[a, 5]]))
 ```
 This takes all instances of `a` and replaces it with `5`.  The output is `36`.
