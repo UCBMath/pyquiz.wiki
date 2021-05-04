@@ -2,6 +2,8 @@ Pyquiz is a program that helps you write Canvas quizzes.
 
 # Tutorials
 
+* [Examples of every question type](https://github.com/UCBMath/pyquiz/blob/main/examples/question_types.qz.py)
+
 # Howtos
 
 # Explanations
