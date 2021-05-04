@@ -98,4 +98,4 @@ gives
 
 ***
 
-A version of the file created in this tutorial is [here](https://github.com/UCBMath/pyquiz/blob/main/examples/simple_quiz.qz.py)
+A version of the file created in this tutorial is [here](https://github.com/UCBMath/pyquiz/blob/main/examples/expr_test.qz.py)
