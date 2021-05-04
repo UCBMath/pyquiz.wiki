@@ -17,7 +17,7 @@ a = var("a")
 print(a**2 + 3*a + 1)
 ```
 In Python, the `**` operator is exponentiation.
-After choosing this file in the Pyquiz Uploader, when you click "Generate" you should see the following line in the output:
+After choosing this file in the Pyquiz Uploader, when you click "Generate" you should see the following line in the output messages:
 ```
 a^{2} + 3a + 1
 ```
@@ -41,7 +41,30 @@ If we want to expand this, we can use the `expand` function (see the [`pyquiz.ex
 ```python
 print(expand((a + 1)**2))
 ```
+which yields the output
+```
+a^{2} + 2a + 1
+```
 
+The value of a variable can be substituted for other expressions.  The most basic substitution function is `replace`, which replaces entire expressions for other expressions.
+```
+print(replace((a + 1)**2, [[a, 5]]))
+```
+This takes all instances of `a` and replaces it with `5`.  The output is `36`.
+
+An important feature of Python is "format strings."  When a string literal is prefixed with `f`, then this activates a feature where text between curly braces is interpreted as a Python expression, with the result of the expression spliced in as a string.  For example, we can splice in the expanded version of `(a + 1)**2` as LaTeX code:
+```python
+print(rf"\( (a+1)^2 = {expand((a + 1)**2)} \)")
+```
+The additional `r` prefix makes this be a "raw string" as well, which lets us use backslashes (otherwise we would need to write `\\` for the `\(` and `\)` that indicate inline LaTeX).  The resulting output of this is the inline LaTeX
+```
+\( (a+1)^2 = a^{2} + 2a + 1 \)
+```
+An unfortunate aspect of format strings is that curly braces are special, just like in LaTeX, so whenever curly braces are needed for the LaTeX they must be doubled like so:
+```python
+print(rf"\( \frac{{(a+1)^2}}{{ {expand((a + 1)**2)} }} = 1 \)")
+```
+which gives the output `\( \frac{(a+1)^2}{ a^{2} + 2a + 1 } = 1 \)`.
 
 ***
 
