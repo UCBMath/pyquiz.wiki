@@ -1,4 +1,4 @@
-For this brisk tutorial, we assume you have Python 3 and pip installed, and possibly git.
+For this brisk tutorial, we assume you have Python 3 and pip installed, and possibly git.  If you are working on a pre-existing Pyquiz-based course, you might not need to follow these steps because chances are Pyquiz is already included as a folder in its project.
 
 **Step 1.** Obtain a copy of this repository, either by cloning the repository with git or by downloading a zip file using the green "Code" button at https://github.com/UCBMath/pyquiz
 
