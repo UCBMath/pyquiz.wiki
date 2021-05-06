@@ -21,4 +21,4 @@ you want this
 ```python
 print(rf"Consider \(a=\frac{{c}}{{d}}\).")
 ```
-Format strings are great for interpolating values into a string, but unfortunately their syntax conflicts with LaTeX's curly braces.  You need to double every pair of curly braces when they should be literal curly braces.  See [[[[Explanation: string interpolation]].
+Format strings are great for interpolating values into a string, but unfortunately their syntax conflicts with LaTeX's curly braces.  You need to double every pair of curly braces when they should be literal curly braces.  See [[Explanation: string interpolation]].
