@@ -48,7 +48,7 @@ a^{2} + 2a + 1
 
 The value of a variable can be substituted for other expressions.  The most basic substitution function is `replace`, which replaces entire expressions for other expressions.
 ```python
-print(replace((a + 1)**2, [[a, 5]]))
+print(replace((a + 1)**2, (a, 5)))
 ```
 This takes all instances of `a` and replaces it with `5`.  The output is `36`.
 
@@ -89,7 +89,7 @@ giving
 ```
 Of course, we can substitute the value of `a` in this calculation, for example by the value of 9.
 ```python
-print(replace(A @ A, [[a, 9]]))
+print(replace(A @ A, (a, 9)))
 ```
 gives
 ```
