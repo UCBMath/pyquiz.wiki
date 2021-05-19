@@ -1,5 +1,7 @@
 Pyquiz is a program that helps you write Canvas quizzes.
 
+<!-- documentation structure attempts to follow the four types as described by https://documentation.divio.com/ -->
+
 # Tutorials
 
 * [[Tutorial: Installing Pyquiz and opening an example quiz file]]
